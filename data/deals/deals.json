@@ -1,311 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T23:00:55.962282+00:00",
-  "deal_count": 2418,
-  "strong_deal_count": 3,
+  "generated_at": "2026-11-30T03:55:32.534383+00:00",
+  "deal_count": 2432,
+  "strong_deal_count": 2,
   "deals": [
-    {
-      "kind": "flight",
-      "origin": "MAN",
-      "destination": "Tenerife",
-      "country": "Spain",
-      "travel_month": "12",
-      "nights": 9,
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-21",
-      "property": null,
-      "price_gbp": 30,
-      "observed_at": "2026-11-29T23:00:52.728338+00:00",
-      "lead_time_band": "8_30_days",
-      "sample_count": 0,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "strong_flight_deal",
-      "ranking_discount_percent": 25.0,
-      "flight_discount_percent": 25.0,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "strong_flight_deal",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "google_flights_price_insights",
-      "flight_benchmark_source": "google_flights_price_insights",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "medium",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights",
-      "explore_price_gbp": 30.0,
-      "price_source": "google_flights_price_insights"
-    },
     {
       "kind": "hotel",
       "origin": "MAN",
@@ -1086,76 +784,6 @@
       "lead_time_band": "8_30_days",
       "sample_count": 3,
       "benchmark_gbp": 701.0,
-      "discount_percent": 0.0,
-      "deal_status": "not_below_typical_flight",
-      "ranking_discount_percent": 0.0,
-      "flight_discount_percent": 0.0,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "not_below_typical_flight",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "personal_historical_median",
-      "flight_benchmark_source": "personal_historical_median",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "medium",
-      "flight_confidence": "medium"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
-      "destination": "Osaka",
-      "country": "Japan",
-      "travel_month": "01",
-      "nights": 7,
-      "start_date": "2027-01-11",
-      "end_date": "2027-01-18",
-      "property": null,
-      "price_gbp": 741.0,
-      "observed_at": "2026-11-24T06:43:18.536939+00:00",
-      "lead_time_band": "31_90_days",
-      "sample_count": 3,
-      "benchmark_gbp": 741.0,
-      "discount_percent": 0.0,
-      "deal_status": "not_below_typical_flight",
-      "ranking_discount_percent": 0.0,
-      "flight_discount_percent": 0.0,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "not_below_typical_flight",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "personal_historical_median",
-      "flight_benchmark_source": "personal_historical_median",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "medium",
-      "flight_confidence": "medium"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
-      "destination": "Manila",
-      "country": "Philippines",
-      "travel_month": "01",
-      "nights": 7,
-      "start_date": "2027-01-18",
-      "end_date": "2027-01-25",
-      "property": null,
-      "price_gbp": 773.0,
-      "observed_at": "2026-11-24T06:43:18.543480+00:00",
-      "lead_time_band": "31_90_days",
-      "sample_count": 3,
-      "benchmark_gbp": 773.0,
       "discount_percent": 0.0,
       "deal_status": "not_below_typical_flight",
       "ranking_discount_percent": 0.0,
@@ -2663,6 +2291,41 @@
     },
     {
       "kind": "flight",
+      "origin": "LBA",
+      "destination": "Manila",
+      "country": "Philippines",
+      "travel_month": "01",
+      "nights": 7,
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-25",
+      "property": null,
+      "price_gbp": 793.0,
+      "observed_at": "2026-11-30T03:55:30.015800+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 4,
+      "benchmark_gbp": 773.0,
+      "discount_percent": -2.6,
+      "deal_status": "not_below_typical_flight",
+      "ranking_discount_percent": -2.6,
+      "flight_discount_percent": -2.6,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "not_below_typical_flight",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "personal_historical_median",
+      "flight_benchmark_source": "personal_historical_median",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "medium",
+      "flight_confidence": "medium"
+    },
+    {
+      "kind": "flight",
       "origin": "MAN",
       "destination": "Manila",
       "country": "Philippines",
@@ -2676,6 +2339,41 @@
       "lead_time_band": "91_180_days",
       "sample_count": 4,
       "benchmark_gbp": 608.5,
+      "discount_percent": -2.7,
+      "deal_status": "not_below_typical_flight",
+      "ranking_discount_percent": -2.7,
+      "flight_discount_percent": -2.7,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "not_below_typical_flight",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "personal_historical_median",
+      "flight_benchmark_source": "personal_historical_median",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "medium",
+      "flight_confidence": "medium"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Osaka",
+      "country": "Japan",
+      "travel_month": "01",
+      "nights": 7,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-18",
+      "property": null,
+      "price_gbp": 761.0,
+      "observed_at": "2026-11-30T03:55:30.008615+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 4,
+      "benchmark_gbp": 741.0,
       "discount_percent": -2.7,
       "deal_status": "not_below_typical_flight",
       "ranking_discount_percent": -2.7,
@@ -71490,41 +71188,6 @@
     {
       "kind": "flight",
       "origin": "LBA",
-      "destination": "Seoul",
-      "country": "South Korea",
-      "travel_month": "01",
-      "nights": 6,
-      "start_date": "2027-01-18",
-      "end_date": "2027-01-24",
-      "property": null,
-      "price_gbp": 728.0,
-      "observed_at": "2026-11-23T03:29:21.658697+00:00",
-      "lead_time_band": "31_90_days",
-      "sample_count": 0,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
       "destination": "Shanghai",
       "country": "China",
       "travel_month": "11",
@@ -72960,41 +72623,6 @@
     {
       "kind": "flight",
       "origin": "LBA",
-      "destination": "Dubai",
-      "country": "United Arab Emirates",
-      "travel_month": "04",
-      "nights": 6,
-      "start_date": "2027-04-08",
-      "end_date": "2027-04-14",
-      "property": null,
-      "price_gbp": 724.0,
-      "observed_at": "2026-11-24T06:43:18.525687+00:00",
-      "lead_time_band": "91_180_days",
-      "sample_count": 1,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
       "destination": "Tokyo",
       "country": "Japan",
       "travel_month": "12",
@@ -73275,76 +72903,6 @@
     {
       "kind": "flight",
       "origin": "LBA",
-      "destination": "Phuket",
-      "country": "Thailand",
-      "travel_month": "01",
-      "nights": 8,
-      "start_date": "2027-01-11",
-      "end_date": "2027-01-19",
-      "property": null,
-      "price_gbp": 838.0,
-      "observed_at": "2026-11-24T06:43:18.538028+00:00",
-      "lead_time_band": "31_90_days",
-      "sample_count": 0,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
-      "destination": "Bengaluru",
-      "country": "India",
-      "travel_month": "02",
-      "nights": 6,
-      "start_date": "2027-02-04",
-      "end_date": "2027-02-10",
-      "property": null,
-      "price_gbp": 693.0,
-      "observed_at": "2026-11-24T06:43:18.539098+00:00",
-      "lead_time_band": "31_90_days",
-      "sample_count": 1,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
       "destination": "Abu Dhabi",
       "country": "United Arab Emirates",
       "travel_month": "11",
@@ -73391,76 +72949,6 @@
       "observed_at": "2026-11-24T06:43:18.541326+00:00",
       "lead_time_band": "0_7_days",
       "sample_count": 0,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
-      "destination": "Antalya",
-      "country": "Türkiye",
-      "travel_month": "12",
-      "nights": 7,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-18",
-      "property": null,
-      "price_gbp": 101.0,
-      "observed_at": "2026-11-24T06:43:18.542398+00:00",
-      "lead_time_band": "8_30_days",
-      "sample_count": 1,
-      "benchmark_gbp": null,
-      "discount_percent": null,
-      "deal_status": "building_flight_benchmark",
-      "ranking_discount_percent": null,
-      "flight_discount_percent": null,
-      "hotel_discount_percent": null,
-      "combined_discount_percent": null,
-      "flight_deal_status": "building_flight_benchmark",
-      "hotel_deal_status": null,
-      "combined_deal_status": null,
-      "combined_ranking_discount_percent": null,
-      "deal_modes": [
-        "flight"
-      ],
-      "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "insufficient_comparable_history",
-      "hotel_benchmark_source": "insufficient_comparable_history",
-      "combined_benchmark_source": "insufficient_component_benchmarks",
-      "confidence": "low",
-      "flight_confidence": "low"
-    },
-    {
-      "kind": "flight",
-      "origin": "LBA",
-      "destination": "Tbilisi",
-      "country": "Georgia",
-      "travel_month": "12",
-      "nights": 7,
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-28",
-      "property": null,
-      "price_gbp": 418.0,
-      "observed_at": "2026-11-24T06:43:18.544562+00:00",
-      "lead_time_band": "8_30_days",
-      "sample_count": 1,
       "benchmark_gbp": null,
       "discount_percent": null,
       "deal_status": "building_flight_benchmark",
@@ -87615,6 +87103,41 @@
     {
       "kind": "flight",
       "origin": "MAN",
+      "destination": "Tenerife",
+      "country": "Spain",
+      "travel_month": "12",
+      "nights": 9,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-21",
+      "property": null,
+      "price_gbp": 30.0,
+      "observed_at": "2026-11-29T23:00:52.728338+00:00",
+      "lead_time_band": "8_30_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "MAN",
       "destination": "Marrakesh",
       "country": "Morocco",
       "travel_month": "01",
@@ -89426,8 +88949,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 215.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -89441,276 +88964,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -89741,8 +88999,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 218.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -89756,276 +89014,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -90056,8 +89049,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 228.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -90071,276 +89064,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -90371,8 +89099,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 237.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -90386,276 +89114,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -90686,8 +89149,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 255.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -90701,276 +89164,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -91001,8 +89199,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 267.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -91016,276 +89214,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -91316,8 +89249,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 267.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -91331,276 +89264,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -91631,8 +89299,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 272.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -91646,276 +89314,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -91946,8 +89349,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 295.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -91961,276 +89364,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -92261,8 +89399,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 351.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -92276,276 +89414,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -92576,8 +89449,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 357.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -92591,276 +89464,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -92891,8 +89499,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 461.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -92906,276 +89514,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -93206,8 +89549,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 505.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -93221,276 +89564,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -93521,8 +89599,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 519.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -93536,276 +89614,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -93836,8 +89649,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 521.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -93851,276 +89664,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -94151,8 +89699,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 593.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -94166,276 +89714,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -94466,8 +89749,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 608.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -94481,276 +89764,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -94781,8 +89799,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 624.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -94796,276 +89814,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -95096,8 +89849,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 630.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -95111,276 +89864,11 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
     },
     {
       "kind": "hotel",
@@ -95411,8 +89899,8 @@
       "flight_price_gbp": 30.0,
       "flight_benchmark_gbp": null,
       "flight_sample_count": 1,
-      "flight_discount_percent": 25.0,
-      "flight_deal_status": "strong_flight_deal",
+      "flight_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
       "combined_price_gbp": 683.0,
       "combined_benchmark_gbp": null,
       "combined_discount_percent": null,
@@ -95426,276 +89914,711 @@
         "hotel"
       ],
       "benchmark_source": "insufficient_comparable_history",
-      "flight_benchmark_source": "google_flights_price_insights",
+      "flight_benchmark_source": "insufficient_comparable_history",
       "hotel_benchmark_source": "insufficient_comparable_history",
       "combined_benchmark_source": "insufficient_component_benchmarks",
       "confidence": "low",
-      "flight_confidence": "medium",
-      "google_flights_price_insights": {
-        "origin": "MAN",
-        "destination": "Tenerife",
-        "country": "Spain",
-        "departure_date": "2026-12-12",
-        "return_date": "2026-12-21",
-        "explore_fare_gbp": 30.0,
-        "google_flights_lowest_price_gbp": 30,
-        "price_level": "low",
-        "typical_price_low_gbp": 40.0,
-        "typical_price_high_gbp": 340.0,
-        "price_history": [
-          [
-            1790722800,
-            47
-          ],
-          [
-            1790809200,
-            46
-          ],
-          [
-            1790895600,
-            46
-          ],
-          [
-            1790982000,
-            53
-          ],
-          [
-            1791068400,
-            53
-          ],
-          [
-            1791154800,
-            53
-          ],
-          [
-            1791241200,
-            53
-          ],
-          [
-            1791327600,
-            52
-          ],
-          [
-            1791414000,
-            52
-          ],
-          [
-            1791500400,
-            48
-          ],
-          [
-            1791586800,
-            47
-          ],
-          [
-            1791673200,
-            52
-          ],
-          [
-            1791759600,
-            48
-          ],
-          [
-            1791846000,
-            48
-          ],
-          [
-            1791932400,
-            50
-          ],
-          [
-            1792018800,
-            36
-          ],
-          [
-            1792105200,
-            37
-          ],
-          [
-            1792191600,
-            37
-          ],
-          [
-            1792278000,
-            37
-          ],
-          [
-            1792364400,
-            37
-          ],
-          [
-            1792450800,
-            37
-          ],
-          [
-            1792537200,
-            35
-          ],
-          [
-            1792623600,
-            35
-          ],
-          [
-            1792710000,
-            37
-          ],
-          [
-            1792796400,
-            42
-          ],
-          [
-            1792882800,
-            41
-          ],
-          [
-            1792972800,
-            41
-          ],
-          [
-            1793059200,
-            41
-          ],
-          [
-            1793145600,
-            41
-          ],
-          [
-            1793232000,
-            40
-          ],
-          [
-            1793318400,
-            40
-          ],
-          [
-            1793404800,
-            41
-          ],
-          [
-            1793491200,
-            44
-          ],
-          [
-            1793577600,
-            44
-          ],
-          [
-            1793664000,
-            47
-          ],
-          [
-            1793750400,
-            47
-          ],
-          [
-            1793836800,
-            47
-          ],
-          [
-            1793923200,
-            47
-          ],
-          [
-            1794009600,
-            47
-          ],
-          [
-            1794096000,
-            47
-          ],
-          [
-            1794182400,
-            39
-          ],
-          [
-            1794268800,
-            39
-          ],
-          [
-            1794355200,
-            47
-          ],
-          [
-            1794441600,
-            47
-          ],
-          [
-            1794528000,
-            44
-          ],
-          [
-            1794614400,
-            42
-          ],
-          [
-            1794700800,
-            40
-          ],
-          [
-            1794787200,
-            37
-          ],
-          [
-            1794873600,
-            38
-          ],
-          [
-            1794960000,
-            38
-          ],
-          [
-            1795046400,
-            38
-          ],
-          [
-            1795132800,
-            37
-          ],
-          [
-            1795219200,
-            37
-          ],
-          [
-            1795305600,
-            36
-          ],
-          [
-            1795392000,
-            35
-          ],
-          [
-            1795478400,
-            38
-          ],
-          [
-            1795564800,
-            38
-          ],
-          [
-            1795651200,
-            38
-          ],
-          [
-            1795737600,
-            30
-          ],
-          [
-            1795824000,
-            30
-          ],
-          [
-            1795910400,
-            30
-          ]
-        ],
-        "observed_at": "2026-11-29T23:00:49.161666+00:00",
-        "source": "google_flights_price_insights",
-        "benchmark_status": "strong_deal",
-        "discount_vs_typical_low_percent": 25.0
-      },
-      "flight_benchmark_price_gbp": 30,
-      "flight_benchmark_reference_gbp": 40.0,
-      "flight_price_benchmark_source": "google_flights_price_insights"
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Singapore",
+      "country": "Singapore",
+      "travel_month": "01",
+      "nights": 8,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-19",
+      "property": null,
+      "price_gbp": 739.0,
+      "observed_at": "2026-11-30T03:55:29.993102+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Hong Kong",
+      "country": "Hong Kong",
+      "travel_month": "01",
+      "nights": 7,
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-17",
+      "property": null,
+      "price_gbp": 842.0,
+      "observed_at": "2026-11-30T03:55:29.995373+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Dubai",
+      "country": "United Arab Emirates",
+      "travel_month": "04",
+      "nights": 6,
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-14",
+      "property": null,
+      "price_gbp": 744.0,
+      "observed_at": "2026-11-30T03:55:29.996559+00:00",
+      "lead_time_band": "91_180_days",
+      "sample_count": 2,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Tokyo",
+      "country": "Japan",
+      "travel_month": "01",
+      "nights": 7,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-18",
+      "property": null,
+      "price_gbp": 767.0,
+      "observed_at": "2026-11-30T03:55:29.997806+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Bangkok",
+      "country": "Thailand",
+      "travel_month": "04",
+      "nights": 9,
+      "start_date": "2027-04-19",
+      "end_date": "2027-04-28",
+      "property": null,
+      "price_gbp": 773.0,
+      "observed_at": "2026-11-30T03:55:29.999008+00:00",
+      "lead_time_band": "91_180_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Mumbai",
+      "country": "India",
+      "travel_month": "03",
+      "nights": 7,
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-25",
+      "property": null,
+      "price_gbp": 585.0,
+      "observed_at": "2026-11-30T03:55:30.000217+00:00",
+      "lead_time_band": "91_180_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "travel_month": "12",
+      "nights": 7,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-14",
+      "property": null,
+      "price_gbp": 1066.0,
+      "observed_at": "2026-11-30T03:55:30.001417+00:00",
+      "lead_time_band": "0_7_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "New Delhi",
+      "country": "India",
+      "travel_month": "03",
+      "nights": 8,
+      "start_date": "2027-03-04",
+      "end_date": "2027-03-12",
+      "property": null,
+      "price_gbp": 708.0,
+      "observed_at": "2026-11-30T03:55:30.002635+00:00",
+      "lead_time_band": "91_180_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Federal Territory of Kuala Lumpur",
+      "country": "Malaysia",
+      "travel_month": "01",
+      "nights": 6,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-17",
+      "property": null,
+      "price_gbp": 724.0,
+      "observed_at": "2026-11-30T03:55:30.003818+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Beijing",
+      "country": "China",
+      "travel_month": "12",
+      "nights": 7,
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-07",
+      "property": null,
+      "price_gbp": 1346.0,
+      "observed_at": "2026-11-30T03:55:30.005020+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Seoul",
+      "country": "South Korea",
+      "travel_month": "01",
+      "nights": 6,
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-24",
+      "property": null,
+      "price_gbp": 744.0,
+      "observed_at": "2026-11-30T03:55:30.006233+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 1,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Shanghai",
+      "country": "China",
+      "travel_month": "12",
+      "nights": 6,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-11",
+      "property": null,
+      "price_gbp": 896.0,
+      "observed_at": "2026-11-30T03:55:30.007421+00:00",
+      "lead_time_band": "0_7_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Phuket",
+      "country": "Thailand",
+      "travel_month": "01",
+      "nights": 8,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-19",
+      "property": null,
+      "price_gbp": 858.0,
+      "observed_at": "2026-11-30T03:55:30.009857+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 1,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Bengaluru",
+      "country": "India",
+      "travel_month": "02",
+      "nights": 6,
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-10",
+      "property": null,
+      "price_gbp": 680.0,
+      "observed_at": "2026-11-30T03:55:30.011021+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 2,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "travel_month": "01",
+      "nights": 6,
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-20",
+      "property": null,
+      "price_gbp": 713.0,
+      "observed_at": "2026-11-30T03:55:30.012190+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Ko Samui",
+      "country": "Thailand",
+      "travel_month": "12",
+      "nights": 7,
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-13",
+      "property": null,
+      "price_gbp": 1027.0,
+      "observed_at": "2026-11-30T03:55:30.013394+00:00",
+      "lead_time_band": "0_7_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Antalya",
+      "country": "Türkiye",
+      "travel_month": "12",
+      "nights": 7,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-18",
+      "property": null,
+      "price_gbp": 122.0,
+      "observed_at": "2026-11-30T03:55:30.014616+00:00",
+      "lead_time_band": "8_30_days",
+      "sample_count": 2,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Tbilisi",
+      "country": "Georgia",
+      "travel_month": "12",
+      "nights": 7,
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-28",
+      "property": null,
+      "price_gbp": 384.0,
+      "observed_at": "2026-11-30T03:55:30.017026+00:00",
+      "lead_time_band": "8_30_days",
+      "sample_count": 2,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Tel Aviv-Yafo",
+      "country": "Israel",
+      "travel_month": "12",
+      "nights": 6,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-11",
+      "property": null,
+      "price_gbp": 630.0,
+      "observed_at": "2026-11-30T03:55:30.018208+00:00",
+      "lead_time_band": "0_7_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
+    },
+    {
+      "kind": "flight",
+      "origin": "LBA",
+      "destination": "Denpasar",
+      "country": "Indonesia",
+      "travel_month": "01",
+      "nights": 7,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-29",
+      "property": null,
+      "price_gbp": 997.0,
+      "observed_at": "2026-11-30T03:55:30.019382+00:00",
+      "lead_time_band": "31_90_days",
+      "sample_count": 0,
+      "benchmark_gbp": null,
+      "discount_percent": null,
+      "deal_status": "building_flight_benchmark",
+      "ranking_discount_percent": null,
+      "flight_discount_percent": null,
+      "hotel_discount_percent": null,
+      "combined_discount_percent": null,
+      "flight_deal_status": "building_flight_benchmark",
+      "hotel_deal_status": null,
+      "combined_deal_status": null,
+      "combined_ranking_discount_percent": null,
+      "deal_modes": [
+        "flight"
+      ],
+      "benchmark_source": "insufficient_comparable_history",
+      "flight_benchmark_source": "insufficient_comparable_history",
+      "hotel_benchmark_source": "insufficient_comparable_history",
+      "combined_benchmark_source": "insufficient_component_benchmarks",
+      "confidence": "low",
+      "flight_confidence": "low"
     }
   ]
 }
