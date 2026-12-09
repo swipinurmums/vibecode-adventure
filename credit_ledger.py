@@ -6,10 +6,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 PATH = Path("data/usage/monthly.json")
-# SerpApi renews on the 4th of each month (the 2026-12-04 renewal
-# follows a 2026-11-04 cycle start). Keep the ledger aligned to that cycle.
+# SerpApi renews on the 4th of each month. Keep the ledger aligned to that cycle.
 BILLING_CYCLE_DAY = 4
-CAPS = {"flight": 142, "personal": 25, "hotel": 45, "research": 28, "coverage": 10}
+# The unused manual-search allowance has been moved into automated flight discovery.
+CAPS = {"flight": 167, "hotel": 45, "research": 28, "coverage": 10}
 TOTAL_CAP = 250
 
 def month_key(now=None):
@@ -41,7 +41,7 @@ def current(data):
         months[key] = months.pop(legacy_key)
     return months.setdefault(key, {
         "baseline_used": None,
-        "reserved": {"flight": 0, "personal": 0, "hotel": 0, "research": 0, "coverage": 0}
+        "reserved": {"flight": 0, "hotel": 0, "research": 0, "coverage": 0}
     })
 
 def status(data):
@@ -63,10 +63,9 @@ def reconcile(baseline_used):
     month = current(data)
     if month.get("baseline_used") is not None:
         raise RuntimeError("This month is already reconciled. Refusing to reset recorded reservations.")
-    # Prior unclassified usage is conservatively charged to the flight bucket,
-    # preserving the 50 personal and 80 hotel allocations.
+    # Any provider usage before reconciliation is charged to the flight allocation.
     month["baseline_used"] = baseline_used
-    month["reserved"] = {"flight": baseline_used, "personal": 0, "hotel": 0, "research": 0, "coverage": 0}
+    month["reserved"] = {"flight": baseline_used, "hotel": 0, "research": 0, "coverage": 0}
     data["reconciled"] = True
     save(data)
     print(f"Saved opening baseline of {baseline_used} searches for billing cycle {month_key()}.")
