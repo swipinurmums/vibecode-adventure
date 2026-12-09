@@ -24,5 +24,8 @@
     "north_america": "/m/059g4",
     "south_america": "/m/06n3y",
     "oceania": "/m/05nrg"
-  }
+  },
+  "excluded_destinations": [
+    "Tel Aviv"
+  ]
 }
