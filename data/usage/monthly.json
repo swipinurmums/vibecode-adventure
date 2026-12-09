@@ -11,6 +11,15 @@
         "research": 9,
         "coverage": 10
       }
+    },
+    "2026-12-04": {
+      "baseline_used": 0,
+      "reserved": {
+        "flight": 0,
+        "hotel": 0,
+        "research": 0,
+        "coverage": 0
+      }
     }
   }
 }
