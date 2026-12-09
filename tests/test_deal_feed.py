@@ -92,6 +92,16 @@ class DealFeedTests(unittest.TestCase):
         self.assertEqual(deal["deal_status"],"strong_flight_deal")
         self.assertEqual(deal["deal_modes"],["flight"])
 
+    def test_excluded_destinations_are_removed_from_feed(self):
+        from unittest.mock import patch
+        tel_aviv = {"kind":"flight","origin":"MAN","destination":"Tel Aviv-Yafo",
+                    "country":"Israel","start_date":"2027-05-01","end_date":"2027-05-08",
+                    "price_gbp":100,"observed_at":"2026-11-01"}
+        rome = dict(tel_aviv, destination="Rome", country="Italy")
+        with patch("deal_feed.is_excluded_destination", side_effect=lambda destination, country=None: "tel aviv" in (destination or "").casefold()):
+            feed = build_feed([tel_aviv, rome], {})
+        self.assertEqual([deal["destination"] for deal in feed["deals"]], ["Rome"])
+
     def test_missing_benchmarks_are_not_called_deals(self):
         result = rank_record({"kind":"hotel","deal_status":"building_history"})
         self.assertEqual(result["deal_status"],"building_hotel_benchmark")
