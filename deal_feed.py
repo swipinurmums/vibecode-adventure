@@ -5,7 +5,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from deal_tracker import load_history
+from deal_tracker import load_history, is_excluded_destination
 
 
 def trip_key(row):
@@ -125,6 +125,8 @@ def build_feed(history, insights):
     records = []
     matched_insights = set()
     for row in latest_rows(history):
+        if is_excluded_destination(row.get('destination'), row.get('country')):
+            continue
         key = (row.get("origin"), row.get("destination"), row.get("start_date"), row.get("end_date"))
         insight = insights.get(key)
         record = dict(row)
@@ -192,6 +194,8 @@ def build_feed(history, insights):
     # A route insight is a standalone flight opportunity even if no hotel was
     # searched for that destination or date.
     for key, insight in insights.items():
+        if is_excluded_destination(insight.get('destination'), insight.get('country')):
+            continue
         if key in matched_insights:
             continue
         row = {
