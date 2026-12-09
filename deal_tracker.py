@@ -9,6 +9,19 @@ from pathlib import Path
 
 HISTORY = Path("data/history/observations.jsonl")
 MIN_SAMPLES = 3
+CONFIG = Path("config.json")
+
+
+def is_excluded_destination(destination, country=None):
+    """Match configured destination exclusions case-insensitively."""
+    if not destination:
+        return False
+    try:
+        exclusions = json.loads(CONFIG.read_text(encoding="utf-8")).get("excluded_destinations", [])
+    except (OSError, json.JSONDecodeError):
+        exclusions = []
+    label = str(destination).casefold().strip()
+    return any(str(term).casefold().strip() in label for term in exclusions if str(term).strip())
 
 
 def load_history(path=HISTORY):
@@ -264,6 +277,8 @@ def ingest_explore(source, history_path=HISTORY):
     history = load_history(history_path)
     rows = []
     for item in payload.get("destinations", []):
+        if is_excluded_destination(item.get("name"), item.get("country")):
+            continue
         if item.get("flight_price") is None:
             continue
         row = observation("flight", airport, item.get("name"), item.get("country"),
@@ -282,6 +297,8 @@ def ingest_hotels(source, history_path=HISTORY):
     history = load_history(history_path)
     rows = []
     for item in source_rows:
+        if is_excluded_destination(item.get("destination"), item.get("country")):
+            continue
         row = observation(
             "hotel", item.get("origin"), item.get("destination"), item.get("country"),
             item.get("flight_departure_date"), item.get("flight_return_date"),
@@ -357,7 +374,7 @@ def ingest_hotels(source, history_path=HISTORY):
 
 def rebuild_history(path=HISTORY):
     """Re-score saved observations chronologically using strict exact-date matches."""
-    rows = sorted(load_history(path), key=lambda r: str(r.get("observed_at") or ""))
+    rows = sorted((r for r in load_history(path) if not is_excluded_destination(r.get("destination"), r.get("country"))), key=lambda r: str(r.get("observed_at") or ""))
     rebuilt = []
     for original in rows:
         row = dict(original)
