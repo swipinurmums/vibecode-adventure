@@ -17,7 +17,7 @@
       "reserved": {
         "flight": 5,
         "hotel": 0,
-        "research": 0,
+        "research": 1,
         "coverage": 2
       }
     }
